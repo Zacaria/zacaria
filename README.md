@@ -54,4 +54,4 @@ I also care about the guy who can `git blame` me 👀.
 
 2026 - [TOML](https://havesomecode.github.io/havesome-toml/)
 
-2026 - [AI Memory](https://zacaria.github.io/havesome-memory/)
+2026 - [AI Memory](https://zacaria.github.io/havesome-memory/) [Agents cheatsheet](https://havesome-agents.vercel.app/)
